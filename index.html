@@ -188,6 +188,7 @@ footer {
         <a href="#">Home</a>
         <a href="#shop">Shop</a>
         <a href="#about">About</a>
+        <h3 id=cart-total">Total
         <a href="#cart">Bag (<span id="cart-count">0</span>)</a>
     </nav>
 </header>
@@ -219,7 +220,8 @@ ADD TO CART
            <img src="https://images.unsplash.com/photo-1512499617640-c74ae3a79d37?w=600" alt="Phone accessories">
             <h3>Phone Stands</h3>
             <p>Simple style and convenience.</p>
-            <div class="price">phone Stands-Rs299</div>
+            <div class="price">p
+                Phone Stands-Rs299</div>
           <button class="add-cart" onclick="addToCart('Phone Stands', 299)">
 ADD TO CART
 </button>
@@ -324,4 +326,33 @@ updateCart();
 
 </script>
 </body>
+    <section class="section" id="cart">
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cart-items">
+        Your bag is empty.
+    </div>
+        <section class="section" id="cart">
+
+    <h2>Your Shopping Bag</h2>
+
+    <div id="cart-items">
+        Your bag is empty.
+    </div>
+
+    <h3 id="cart-total">Total: ₹0</h3>
+
+    <button class="add-cart" onclick="document.getElementById('checkout').scrollIntoView({behavior:'smooth'})">
+    PROCEED TO CHECKOUT
+    </button>
+
+</section>
+    <footer id="about">
+        
+    <p>ADORA</p>
+     <p>by GARUDA</p>
+    <p>Little details. Beautiful spaces.</p>
+    <br>
+    <p>© 2026 All rights reserved.</p>
+</footer>
 </html>
