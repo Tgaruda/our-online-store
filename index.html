@@ -126,6 +126,19 @@ nav a {
     text-decoration: none;
     border-bottom: 1px solid #9b805d;
 }
+    .add-cart {
+    background: #9b805d;
+    color: white;
+    border: none;
+    padding: 13px 22px;
+    cursor: pointer;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+.add-cart:hover {
+    background: #40372f;
+}
 
 footer {
     background: #40372f;
@@ -148,6 +161,7 @@ footer {
         grid-template-columns: 1fr;
     }
 }
+    
 </style>
 </head>
 
@@ -159,6 +173,7 @@ footer {
         <a href="#">Home</a>
         <a href="#shop">Shop</a>
         <a href="#about">About</a>
+        <a href="#cart">Bag (<span id="cart-count">0</span>)</a>
     </nav>
 </header>
 
@@ -180,7 +195,9 @@ footer {
             <h3>Desk Organisers</h3>
             <p>Elegant everyday organisation.</p>
             <div class="price">Coming Soon</div>
-            <a href="#shop">DISCOVER</a>
+           <button class="add-cart" onclick="addToCart('Desk Organisers', 499)">
+ADD TO CART
+</button>
         </div>
 
         <div class="product">
@@ -188,7 +205,9 @@ footer {
             <h3>Phone Stands</h3>
             <p>Simple style and convenience.</p>
             <div class="price">Coming Soon</div>
-            <a href="#shop">DISCOVER</a>
+          <button class="add-cart" onclick="addToCart('Phone Stands', 299)">
+ADD TO CART
+</button>
         </div>
 
         <div class="product">
@@ -196,7 +215,9 @@ footer {
             <h3>Desk Accessories</h3>
             <p>Details that make a difference.</p>
             <div class="price">Coming Soon</div>
-            <a href="#shop">DISCOVER</a>
+           <button class="add-cart" onclick="addToCart('Desk Accessories', 399)">
+ADD TO CART
+</button>
         </div>
 
     </div>
